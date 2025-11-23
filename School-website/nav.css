@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Font stuff */
+
+.navbar {
+    font-family: "Roboto"
+}
+
+h1 {
+    font-family: "DM Serif Text"
+}
+
+
+/* navbar */
+.navbar {
+    background-color: #009B48;
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 1px 2px 5px black;
+}
+
+.navItem{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    padding: 16px 100px;
+    background-color: #009B49;
+    border: none;
+    font-family: inherit;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    min-width: 160px;
+    z-index: 1;
+    flex-direction: column;
+    top: 100%; 
+    box-shadow: 1px 2px 5px black;
+}
+.navItem:hover {
+    background-color: #9BF498;
+}
+
+.dropdown-content a {
+    display: block;
+}
+
+.dropdown:hover > .dropdown-content { 
+    display: flex;
+}
+
+.dropdown-content:hover {
+    display: flex;
+}
+
+/* content */
+
+.content {
+    padding: 10px;
+    padding-top: 70px;
+    margin-left: 200px;
+    margin-right: 200px;
+    box-shadow: 1px 5px 5px #009B49;
+}
+
+h1 {
+    text-align: center;
+    padding: 10px;
+    font-size: 50px;
+    color: #004600;
+}
+
+.content img, .content p, h3 {
+    padding: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.content p {
+    font-size: 17px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+.content a {
+    color: red;
+}
+
+.content a:hover {
+    color: darkred;
+}
+
+.content a:active {
+    color: orange;
+}
